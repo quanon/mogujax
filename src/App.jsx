@@ -53,7 +53,10 @@ function App() {
         {/* Header */}
         <div className="navbar shadow-lg">
           <div className="flex-1">
-            <h1 className="text-2xl font-bold ml-4">MoguJax</h1>
+            <div className="flex items-center gap-2 ml-4">
+              <img src="/mogujax.png" alt="MoguJax Logo" className="logo" />
+              <h1 className="text-2xl font-bold">MoguJax</h1>
+            </div>
           </div>
           <div className="flex-none">
             <div className="form-control">
